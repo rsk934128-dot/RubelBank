@@ -1,0 +1,6 @@
+{
+  "name": "RubelBank International",
+  "description": "RubelBank & GhostRecap Malaysia-Bangladesh Cross-Border Fintech Hub & Developer Academy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
